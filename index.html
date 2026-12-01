@@ -36,6 +36,9 @@ h1 { margin: 10px 0 0; font-size: clamp(28px, 4.4vw, 40px); font-weight: 600; le
 p { margin: 0; color: var(--muted); max-width: 40ch; text-wrap: balance; font-size: 18px; }
 .mail { font: 15px/1 var(--mono); margin-top: 10px; }
 .mail a { color: var(--fg); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.made a { color: var(--fg); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.made a:hover { color: var(--accent); }
+.made a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
 .mail a:hover { color: var(--accent); }
 .mail a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
 footer { font: 12px/1.4 var(--mono); color: var(--muted); text-align: center; padding-block: 22px;
@@ -53,9 +56,10 @@ footer { font: 12px/1.4 var(--mono); color: var(--muted); text-align: center; pa
     <div class="mark" id="mark" role="img" aria-label="Resonant Ventures logo"></div>
     <h1>Resonant Ventures</h1>
     <p>A small software company building AI-first products.</p>
+    <p class="made">Makers of <a href="https://counterparts.ai/">Counterparts</a>, a memory for AI.</p>
     <div class="mail"><a href="mailto:hi@resonantventures.com">hi@resonantventures.com</a></div>
   </main>
-  <footer>&copy; 2026 Resonant Ventures</footer>
+  <footer>&copy; 2026 Resonant Ventures LLC, a Montana limited liability company</footer>
 </div>
 <script>
 (() => {
